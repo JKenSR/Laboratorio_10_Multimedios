@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rótulos UCR – Web Components</title>
+    <link rel="stylesheet" href="css/global.css">
+</head>
+
+<body>
+    <div class="contenedor">
+
+        <!-- ── Rótulo de oficinas ────────────────────────────────── -->
+        <rotulo-oficinas footer="UCR">
+            <linea-oficina>Aulas 5, 6, 7</linea-oficina>
+            <linea-oficina>Apoyo Informático</linea-oficina>
+            <linea-oficina>Servidores</linea-oficina>
+            <linea-oficina>Laboratorio 1 y 2</linea-oficina>
+            <linea-oficina>Coordinación Informática Empresarial</linea-oficina>
+        </rotulo-oficinas>
+
+        <!-- ── Rótulo campaña ────────────────────────────────────── -->
+        <rotulo-campana
+            titulo="LA SEDE\nTE ACOMPAÑA"
+            frase="El respeto no se negocia"
+            frase-bold="¡Para ya de acosar!"
+            sigla-1="UCR"  nombre-1="Universidad de Costa Rica"
+            sigla-2="SG"   nombre-2="Sede Guanacaste"
+            sello="✦ compromiso con el buen trato ✦"
+        >
+            <!--
+                slot="imagenes" → las imágenes van aquí, no como atributos.
+                El componente las coloca en su zona central.
+            -->
+            <img slot="imagenes"
+                 src="assets/images/pexels-karola-g-4379964-removebg-preview.png"
+                 alt="Imagen izquierda">
+            <img slot="imagenes"
+                 src="assets/images/pexels-rheza-aulia-1780651-3376266-removebg-preview.png"
+                 alt="Imagen derecha">
+        </rotulo-campana>
+
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
